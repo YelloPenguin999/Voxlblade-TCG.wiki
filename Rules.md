@@ -20,4 +20,6 @@ Some Effect cards will instead say ACT. Action cards are a special Effect card t
 
 Once per turn at the end of your turn, you and your mobs may attack any enemy targets in any order. You can only attack your opponent directly if they have no mobs (literally a MTG ripoff).
 
+Damage is persistent like in Pokemon - mark damage dealt to enemies or the opponent using the handy Dice tool provided on the right.
+
 **Gameplay**
