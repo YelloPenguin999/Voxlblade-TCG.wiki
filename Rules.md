@@ -23,3 +23,6 @@ Once per turn at the end of your turn, you and your mobs may attack any enemy ta
 Damage is persistent like in Pokemon - mark damage dealt to enemies or the opponent using the handy Dice tool provided on the right.
 
 **Gameplay**
+At the start of your turn, set the Bril counter to 5 and draw a card.
+Play any cards from your hand if you want to, as long as the conditions are met.
+At the end of your turn, if you didn't use your Action, you can attack. Your mobs can attack even if you used your Action, unless stated otherwise.
