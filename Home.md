@@ -4,4 +4,4 @@ Welcome to the Voxlblade TCG wiki!
 * Left click - drag a card
 * Right click - drag a stack of cards
 * Shift - shuffle stack of cards
-* Space -  display card at a more readable scale. Can be used slong with Left click to enlarge card and move.
+* Space -  display card at a more readable scale. Can be used along with Left click to enlarge card and move.
